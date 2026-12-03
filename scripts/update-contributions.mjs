@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, unlink, writeFile } from 'node:fs/promises';
 
 const token = process.env.CONTRIBUTIONS_TOKEN;
 const username = process.env.GITHUB_REPOSITORY_OWNER;
@@ -94,12 +94,16 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" vi
 ${cells}
 </svg>
 `;
-await writeFile('profile/contributions.svg', svg);
 const readme = await readFile('README.md', 'utf8');
-const cardPath = /\.\/profile\/contributions\.svg(?:\?v=[0-9a-f]+)?/g;
-if (!cardPath.test(readme)) {
+const cardPath = /\.\/profile\/contributions(?:-[0-9a-f]{12})?\.svg(?:\?v=[0-9a-f]+)?/;
+const oldReference = readme.match(cardPath)?.[0];
+if (!oldReference) {
   throw new Error('Contribution card reference not found in README.md');
 }
 const version = createHash('sha256').update(svg).digest('hex').slice(0, 12);
-await writeFile('README.md', readme.replace(cardPath, `./profile/contributions.svg?v=${version}`));
+const newReference = `./profile/contributions-${version}.svg`;
+await writeFile(newReference, svg);
+await writeFile('README.md', readme.replace(cardPath, newReference));
+const oldPath = oldReference.split('?')[0];
+if (oldPath !== newReference) await unlink(oldPath);
 console.log(`Updated contribution card: ${total} contributions, current streak ${currentStreak}, longest streak ${longestStreak}`);
