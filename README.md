@@ -126,8 +126,11 @@ I'm currently working at **OTech Engineering Technology Company** as an **ERP De
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lami-Chemeda&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=00d4ff&amp;ring=00d4ff&amp;fire=ff6b6b&amp;currStreakLabel=00d4ff&amp;sideLabels=00d4ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=888888" alt="Current and longest GitHub contribution streaks" width="60%"/>
+  <img src="./profile/contributions.svg" alt="GitHub contributions in the last year" width="40%"/>
+  <img src="https://streak-stats.demolab.com?user=Lami-Chemeda&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=00d4ff&amp;ring=00d4ff&amp;fire=ff6b6b&amp;currStreakLabel=00d4ff&amp;sideLabels=00d4ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=888888&amp;hide_total_contributions=true" alt="Current and longest GitHub contribution streaks" width="60%"/>
 </p>
+
+The contribution count is updated from GitHub every six hours. To include private contributions, add a personal access token as the repository Actions secret `CONTRIBUTIONS_TOKEN`.
 
 ---
 

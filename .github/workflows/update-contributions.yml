@@ -1,0 +1,37 @@
+name: Update contribution count
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/update-contributions.yml'
+      - 'scripts/update-contributions.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-contribution-count
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate contribution card
+        run: node scripts/update-contributions.mjs
+        env:
+          CONTRIBUTIONS_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || github.token }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+      - name: Commit updated card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/contributions.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update contribution count"
+            git push
+          fi
