@@ -1,4 +1,5 @@
-import { writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const token = process.env.CONTRIBUTIONS_TOKEN;
 const username = process.env.GITHUB_REPOSITORY_OWNER;
@@ -94,4 +95,11 @@ ${cells}
 </svg>
 `;
 await writeFile('profile/contributions.svg', svg);
+const readme = await readFile('README.md', 'utf8');
+const cardPath = /\.\/profile\/contributions\.svg(?:\?v=[0-9a-f]+)?/g;
+if (!cardPath.test(readme)) {
+  throw new Error('Contribution card reference not found in README.md');
+}
+const version = createHash('sha256').update(svg).digest('hex').slice(0, 12);
+await writeFile('README.md', readme.replace(cardPath, `./profile/contributions.svg?v=${version}`));
 console.log(`Updated contribution card: ${total} contributions, current streak ${currentStreak}, longest streak ${longestStreak}`);
