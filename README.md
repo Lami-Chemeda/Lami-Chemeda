@@ -28,25 +28,15 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
 
 ## 🚀 Featured Projects
 
-### 🗳️ Ethiopian Government Online Voting System (EGOVS)
-
-A web-based voting platform built with a **C# and ASP.NET Core MVC backend** and an HTML/CSS frontend. The project explores election management, voter workflows, and digital voting.
-
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C sharp" /> <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS" />
-
-**[View repository](https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system)** · **[Visit live site](https://ethiopian-government-online-voting.onrender.com/)**
-
-### More Projects
-
-| Project | Description |
+| | |
 | :--- | :--- |
-| [🎓 Student Registration System](https://github.com/Lami-Chemeda/StudentRegistrationSystem) | A web application for student registration and administration. |
-| [🚚 Fleet Management System](https://github.com/Lami-Chemeda/fleet_management) | An Odoo-based project for fleet and vehicle management. |
-| [📄 Employee Resume Analyser AI](https://github.com/Lami-Chemeda/employee-resume-analyser-ai-by-phyton) | A resume analysis project combining Python and a web interface. |
-| [💱 Currency Convertor App](https://github.com/Lami-Chemeda/currency-convertor-app) | A mobile currency conversion application built with React Native. |
-| [📦 Product Tracker](https://github.com/Lami-Chemeda/product_tracker) | A Python project for tracking products. |
+| **[🗳️ Ethiopian Government Online Voting System (EGOVS)](https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system)**<br/><a href="https://ethiopian-government-online-voting.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-00d4ff?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Visit the live voting system"/></a><br/><blockquote>A web-based voting platform for election management and voter workflows, with a C# and ASP.NET Core MVC backend.</blockquote><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C sharp"/> <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS"/> | **[🎓 Student Registration System](https://github.com/Lami-Chemeda/StudentRegistrationSystem)**<br/><blockquote>A web application for student registration and administration.</blockquote> |
+| **[📄 Employee Resume Analyser AI](https://github.com/Lami-Chemeda/employee-resume-analyser-ai-by-phyton)**<br/><blockquote>A resume analysis project combining Python and a web interface.</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> | **[🚚 Fleet Management System](https://github.com/Lami-Chemeda/fleet_management)**<br/><blockquote>An Odoo-based project for fleet and vehicle management.</blockquote><img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&amp;logo=odoo&amp;logoColor=white" alt="Odoo"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> |
+| **[💱 Currency Convertor App](https://github.com/Lami-Chemeda/currency-convertor-app)**<br/><blockquote>A mobile currency conversion application built with React Native.</blockquote><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native"/> | **[📦 Product Tracker](https://github.com/Lami-Chemeda/product_tracker)**<br/><blockquote>A Python project for tracking products.</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> |
 
-**[Explore all repositories →](https://github.com/Lami-Chemeda?tab=repositories)**
+<p align="center">
+  <a href="https://github.com/Lami-Chemeda?tab=repositories"><img src="https://img.shields.io/badge/Browse%20All%20Repositories-00d4ff?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="Browse all repositories on GitHub"/></a>
+</p>
 
 ## 🛠️ Technologies & Tools
 
@@ -67,8 +57,6 @@ A web-based voting platform built with a **C# and ASP.NET Core MVC backend** and
 <div align="center">
   <img src="./profile/contributions.svg" alt="GitHub contributions in the last year" width="40%" />
   <img src="https://streak-stats.demolab.com?user=Lami-Chemeda&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=00d4ff&amp;ring=00d4ff&amp;fire=ff6b6b&amp;currStreakLabel=00d4ff&amp;sideLabels=00d4ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=888888&amp;hide_total_contributions=true" alt="Current and longest GitHub contribution streaks" width="60%" />
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lami-Chemeda&amp;theme=tokyonight" alt="GitHub contribution activity by date" width="100%" />
   <br/>
   <a href="https://github.com/Lami-Chemeda?tab=overview">View my contribution graph on GitHub</a>
 </div>
