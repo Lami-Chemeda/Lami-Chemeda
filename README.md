@@ -55,13 +55,12 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="./profile/contributions.svg" alt="GitHub contributions in the last year" width="40%" />
-  <img src="https://streak-stats.demolab.com?user=Lami-Chemeda&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=00d4ff&amp;ring=00d4ff&amp;fire=ff6b6b&amp;currStreakLabel=00d4ff&amp;sideLabels=00d4ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=888888&amp;hide_total_contributions=true" alt="Current and longest GitHub contribution streaks" width="60%" />
+  <img src="./profile/contributions.svg" alt="GitHub contributions, daily contribution graph, and streaks for the last year" width="100%" />
   <br/>
   <a href="https://github.com/Lami-Chemeda?tab=overview">View my contribution graph on GitHub</a>
 </div>
 
-<sub>The contribution count is updated from GitHub every six hours. To include private contributions, add a personal access token as the repository Actions secret <code>CONTRIBUTIONS_TOKEN</code>.</sub>
+<sub>The count, graph, and streaks are updated from GitHub every six hours. Streaks are limited to the last year. To include private contributions, add a personal access token as the repository Actions secret <code>CONTRIBUTIONS_TOKEN</code>.</sub>
 
 ---
 
