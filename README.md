@@ -12,7 +12,7 @@
 <br/>
 
 <h2 align="center">👋 Hello everyone, I am Lami!</h2>
-<h4 align="center">Full Stack Developer | ERP Developer | Web Application Developer</h4>
+<h4 align="center">ERP Developer at OTech Engineering Technology Company | Full-Stack Developer</h4>
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 I'm **Lami Chemeda Kitila**, an **Information Technology** graduate from **Mekdela Amba University** — passionate about building **intelligent and attractive systems** that solve real-world problems.
 
-I'm currently working at **OTech Engineering and Technology Solution** as an **ERP Developer & Fullstack Developer**, designing and deploying enterprise and web solutions since **May 2026**.
+I'm currently working at **OTech Engineering Technology Company** as an **ERP Developer and Full-Stack Developer**, designing and deploying enterprise and web solutions since **May 2026**.
 
 🌍 **Portfolio:** [Lami Chemeda | Full-Stack Developer Portfolio](https://lami-chemeda-github-io-75n7.vercel.app/)
 
@@ -47,14 +47,15 @@ I'm currently working at **OTech Engineering and Technology Solution** as an **E
 
 | | |
 | :--- | :--- |
-| **[🗳️ Ethiopian Online Voting System](https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system)**<br/><blockquote>Secure, real-time digital voting platform ensuring transparency and integrity for government elections.</blockquote><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white"/> | **[🎓 Student Registration System](https://github.com/Lami-Chemeda/StudentRegistrationSystem)**<br/><blockquote>Full-featured academic registration portal handling student data, workflows, and administrative tasks.</blockquote><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB"/> |
+| **[🗳️ Ethiopian Online Voting System](https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system)**<br/><img src="https://img.shields.io/badge/Status-Deployed-2ea44f?style=flat-square" alt="Deployment status: Deployed"/> <a href="https://ethiopian-government-online-voting.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-00d4ff?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Visit the live voting system"/></a><br/><blockquote>Secure, real-time digital voting platform ensuring transparency and integrity for government elections.</blockquote><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white"/> | **[🎓 Student Registration System](https://github.com/Lami-Chemeda/StudentRegistrationSystem)**<br/><blockquote>Full-featured academic registration portal handling student data, workflows, and administrative tasks.</blockquote><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB"/> |
 | **[📄 Employee Resume Analyser AI](https://github.com/Lami-Chemeda/employee-resume-analyser-ai)**<br/><blockquote>AI-powered resume screening and analysis tool to extract key information and streamline HR processes.</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"/> <img src="https://img.shields.io/badge/AI%20/%20ML-FF6F00?style=flat-square&amp;logo=openai&amp;logoColor=white"/> | **[🚚 Fleet Management System](https://github.com/Lami-Chemeda/fleet_management)**<br/><blockquote>Comprehensive enterprise system for tracking, maintaining, and managing company fleet operations efficiently.</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white"/> |
 | **[💱 Currency Convertor App](https://github.com/Lami-Chemeda/currency-convertor-app)**<br/><blockquote>Real-time cross-platform mobile application for accurate currency exchange rate conversions.</blockquote><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white"/> <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB"/> | **[📦 Product Tracker](https://github.com/Lami-Chemeda/product_tracker)**<br/><blockquote>Inventory and product lifecycle tracking system designed for enterprise resource planning (ERP).</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white"/> |
 
 <p align="center">
   <br/>
+  <strong>Browse all of my repositories on GitHub</strong><br/><br/>
   <a href="https://github.com/Lami-Chemeda?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-00d4ff?style=for-the-badge&amp;logo=github&amp;logoColor=black"/>
+    <img src="https://img.shields.io/badge/Browse%20All%20Repositories-00d4ff?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="Browse all repositories on GitHub"/>
   </a>
 </p>
 
@@ -109,15 +110,23 @@ I'm currently working at **OTech Engineering and Technology Solution** as an **E
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity & Stats
 
 <p align="center">
-  <img src="https://github.readme-stats.vercel.app/api?username=Lami-Chemeda&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00d4ff&amp;icon_color=00d4ff&amp;text_color=ffffff" alt="Lami's GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lami-Chemeda&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00d4ff&amp;text_color=ffffff" alt="Most Used Languages" width="40%"/>
+  <a href="https://github.com/Lami-Chemeda?tab=overview"><strong>View live contribution totals on GitHub</strong></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lami-Chemeda&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=00d4ff&amp;ring=00d4ff&amp;fire=ff6b6b&amp;currStreakLabel=00d4ff&amp;sideLabels=00d4ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=888888" alt="GitHub Streak" width="60%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Lami-Chemeda&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00d4ff&amp;icon_color=00d4ff&amp;text_color=ffffff" alt="GitHub statistics, including commit activity" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lami-Chemeda&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00d4ff&amp;text_color=ffffff" alt="Most-used languages across GitHub repositories" width="40%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lami-Chemeda&amp;theme=tokyonight" alt="GitHub contribution activity by date" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Lami-Chemeda&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;stroke=00d4ff&amp;ring=00d4ff&amp;fire=ff6b6b&amp;currStreakLabel=00d4ff&amp;sideLabels=00d4ff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=888888" alt="Current and longest GitHub contribution streaks" width="60%"/>
 </p>
 
 ---
