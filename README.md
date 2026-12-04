@@ -28,11 +28,57 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
 
 ## 🚀 Featured Projects
 
-| | |
-| :--- | :--- |
-| **[🗳️ Ethiopian Government Online Voting System (EGOVS)](https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system)**<br/><a href="https://ethiopian-government-online-voting.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-00d4ff?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Visit the live voting system"/></a><br/><blockquote>A web-based voting platform for election management and voter workflows, with a C# and ASP.NET Core MVC backend.</blockquote><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C sharp"/> <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS"/> | **[🎓 Student Registration System](https://github.com/Lami-Chemeda/StudentRegistrationSystem)**<br/><blockquote>A web application for student registration and administration.</blockquote> |
-| **[📄 Employee Resume Analyser AI](https://github.com/Lami-Chemeda/employee-resume-analyser-ai-by-phyton)**<br/><blockquote>A resume analysis project combining Python and a web interface.</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> | **[🚚 Fleet Management System](https://github.com/Lami-Chemeda/fleet_management)**<br/><blockquote>An Odoo-based project for fleet and vehicle management.</blockquote><img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&amp;logo=odoo&amp;logoColor=white" alt="Odoo"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> |
-| **[💱 Currency Convertor App](https://github.com/Lami-Chemeda/currency-convertor-app)**<br/><blockquote>A mobile currency conversion application built with React Native.</blockquote><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native"/> | **[📦 Product Tracker](https://github.com/Lami-Chemeda/product_tracker)**<br/><blockquote>A Python project for tracking products.</blockquote><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗳️ Ethiopian Government Online Voting System</h3>
+      <p>A web-based platform for election management and voter workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C sharp" />
+        <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" />
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS" />
+      </p>
+      <p><a href="https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system"><strong>View repository →</strong></a> &nbsp; · &nbsp; <a href="https://ethiopian-government-online-voting.onrender.com/"><strong>Live demo ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Student Registration System</h3>
+      <p>A web application for student registration and administration.</p>
+      <p><a href="https://github.com/Lami-Chemeda/StudentRegistrationSystem"><strong>View repository →</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📄 Employee Resume Analyser AI</h3>
+      <p>A resume analysis project combining Python and a web interface.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /></p>
+      <p><a href="https://github.com/Lami-Chemeda/employee-resume-analyser-ai-by-phyton"><strong>View repository →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚚 Fleet Management System</h3>
+      <p>An Odoo-based project for fleet and vehicle management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&amp;logo=odoo&amp;logoColor=white" alt="Odoo" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+      </p>
+      <p><a href="https://github.com/Lami-Chemeda/fleet_management"><strong>View repository →</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💱 Currency Convertor App</h3>
+      <p>A mobile currency conversion application built with React Native.</p>
+      <p><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" /></p>
+      <p><a href="https://github.com/Lami-Chemeda/currency-convertor-app"><strong>View repository →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Product Tracker</h3>
+      <p>A Python project for tracking products.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /></p>
+      <p><a href="https://github.com/Lami-Chemeda/product_tracker"><strong>View repository →</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Lami-Chemeda?tab=repositories"><img src="https://img.shields.io/badge/Browse%20All%20Repositories-00d4ff?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="Browse all repositories on GitHub"/></a>
@@ -40,17 +86,53 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
 
 ## 🛠️ Technologies & Tools
 
-**Languages**
+### Languages
 
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C sharp" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=white" alt="C plus plus" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logoColor=white" alt="SQL" />
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=white" alt="C plus plus" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logoColor=white" alt="SQL" />
+</p>
 
-**Frameworks & Platforms**
+### Backend & ERP
 
-<img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&amp;logo=odoo&amp;logoColor=white" alt="Odoo" />
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&amp;logo=odoo&amp;logoColor=white" alt="Odoo" />
+</p>
 
-**Databases & Tools**
+### Frontend & Mobile
 
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&amp;logoColor=white" alt="Microsoft SQL Server" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&amp;logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+</p>
+
+### Developer Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+</p>
 
 ## 📊 GitHub Activity
 
