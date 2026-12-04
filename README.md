@@ -137,7 +137,7 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="./profile/contributions-57400f8ad56b.svg" alt="GitHub contributions, daily contribution graph, and streaks for the last year" width="100%" />
+  <img src="./profile/contributions-90f3eb8fc527.svg" alt="GitHub contributions, daily contribution graph, and streaks for the last year" width="100%" />
   <br/>
   <a href="https://github.com/Lami-Chemeda?tab=overview">View my contribution graph on GitHub</a>
 </div>
