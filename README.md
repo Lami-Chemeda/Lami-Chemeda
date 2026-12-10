@@ -15,8 +15,9 @@
 
 I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong interest in backend engineering. I build web applications and business systems, bringing together application logic, data, and user-facing experiences.
 
-- 💼 ERP Developer and Full-Stack Developer at **OTech Engineering Technology Company**.
+- 💼 Software Developer and AI Engineer at **OTech**, working on Odoo ERP modules for inventory, sales, procurement, HR, fleet, and manufacturing.
 - 🎓 Information Technology graduate from **Mekdela Amba University**.
+- 📜 Udacity certificates in Programming, Data Analysis, and Android Development.
 - 🔧 Focused on backend development, APIs, databases, and enterprise applications.
 - 🌱 Exploring intelligent systems, mobile development, and modern web technologies.
 
@@ -90,6 +91,30 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
       <p><a href="https://github.com/Lami-Chemeda/express-js-on-vercel"><strong>View repository →</strong></a> (private)</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧮 React Native Scientific Calculator</h3>
+      <p>A mobile scientific calculator with a Node.js API for calculation history.</p>
+      <p>React Native · JavaScript · Node.js</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 ASP.NET Authentication Portal</h3>
+      <p>An authentication project built with ASP.NET Core and SQL Server.</p>
+      <p>ASP.NET Core · C# · SQL Server</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👥 Java Employee System</h3>
+      <p>A Java application for employee information management.</p>
+      <p>Java · JDBC · MySQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Responsive Web Calculator</h3>
+      <p>A browser-based calculator built with HTML, CSS, and JavaScript.</p>
+      <p>HTML · CSS · JavaScript</p>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
@@ -117,6 +142,7 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
   <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&amp;logo=odoo&amp;logoColor=white" alt="Odoo" />
 </p>
