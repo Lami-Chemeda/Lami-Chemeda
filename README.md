@@ -86,15 +86,12 @@ I'm **Lami Chemeda Kitila**, a Software Developer and AI Engineer at OTech. I wo
   <tr>
     <td colspan="2" valign="top">
       <h3>🚀 personal portifolio</h3>
-      <p>here this is my professional and attractive personal website so if you need more information you can see it.</p>
+      <p>here this is my professional and attractive personal website so if you need more information you can see it. here my  portifolio was developed by using  Express.js and TypeScript</p>
       <p>
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
       </p>
   <p><a href="https://lami-chemeda-github-io-75n7.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Live demo ↗</strong></a></p>
-
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
