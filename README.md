@@ -85,14 +85,15 @@ I'm **Lami Chemeda Kitila**, a Software Developer and AI Engineer at OTech. I wo
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🚀 Express.js on Vercel</h3>
-      <p>An Express.js app deployed on Vercel, with HTML pages, a sample JSON API, and a health-check endpoint.</p>
+      <h3>🚀 personal portifolio</h3>
+      <p>here this is my professional and attractive personal website so if you need more information you can see it.</p>
       <p>
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
       </p>
-      <p><a href="https://express-js-on-vercel-acme-3a55.vercel.app"><strong>Live demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Lami-Chemeda/express-js-on-vercel"><strong>View repository →</strong></a> (private)</p>
+  <p><a href="https://lami-chemeda-github-io-75n7.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Live demo ↗</strong></a></p>
+
     </td>
   </tr>
   <tr>
