@@ -13,9 +13,9 @@
 
 ## 👋 About Me
 
-I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong interest in backend engineering. I build web applications and business systems, bringing together application logic, data, and user-facing experiences.
+I'm **Lami Chemeda Kitila**, a Software Developer and AI Engineer at OTech. I work on Odoo ERP modules and build web, backend, and mobile applications. See my [portfolio](https://lami-chemeda-github-io-75n7.vercel.app/) for detailed project case studies.
 
-- 💼 Software Developer and AI Engineer at **OTech**, working on Odoo ERP modules for inventory, sales, procurement, HR, fleet, and manufacturing.
+- 💼 Software Developer and AI Engineer at **OTech Engineering and Solution Company** since September 2025, working on Odoo ERP modules for inventory, sales, procurement, HR, fleet, and MRP.
 - 🎓 Information Technology graduate from **Mekdela Amba University**.
 - 📜 Udacity certificates in Programming, Data Analysis, and Android Development.
 - 🔧 Focused on backend development, APIs, databases, and enterprise applications.
@@ -33,7 +33,7 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
   <tr>
     <td width="50%" valign="top">
       <h3>🗳️ Ethiopian Government Online Voting System</h3>
-      <p>A web-based platform for election management and voter workflows.</p>
+      <p>A secure, high-concurrency voting platform with a supervisor panel for monitoring voting stations in real time. Its architecture uses data verification and role-based controls.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C sharp" />
         <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" />
@@ -44,7 +44,7 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
     </td>
     <td width="50%" valign="top">
       <h3>🎓 Student Registration System</h3>
-      <p>A web application for student registration and administration.</p>
+      <p>A web application concept for student registration and administration, also listed in my portfolio project directory.</p>
       <p><a href="https://github.com/Lami-Chemeda/StudentRegistrationSystem"><strong>View repository →</strong></a></p>
     </td>
   </tr>
@@ -68,8 +68,12 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
   <tr>
     <td width="50%" valign="top">
       <h3>💱 Currency Convertor App</h3>
-      <p>A mobile currency conversion application built with React Native.</p>
-      <p><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" /></p>
+      <p>A React Native currency converter with live exchange-rate retrieval and offline fallback, backed by a Node.js API with local caching.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" />
+        <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&amp;logo=node.js&amp;logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
+      </p>
       <p><a href="https://github.com/Lami-Chemeda/currency-convertor-app"><strong>View repository →</strong></a></p>
     </td>
     <td width="50%" valign="top">
@@ -82,40 +86,54 @@ I'm **Lami Chemeda Kitila**, a full-stack and ERP developer with a strong intere
   <tr>
     <td colspan="2" valign="top">
       <h3>🚀 Express.js on Vercel</h3>
-      <p>An Express.js app for Vercel with HTML pages, a sample JSON API, and a health-check endpoint.</p>
+      <p>An Express.js app deployed on Vercel, with HTML pages, a sample JSON API, and a health-check endpoint.</p>
       <p>
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
       </p>
-      <p><a href="https://github.com/Lami-Chemeda/express-js-on-vercel"><strong>View repository →</strong></a> (private)</p>
+      <p><a href="https://express-js-on-vercel-acme-3a55.vercel.app"><strong>Live demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Lami-Chemeda/express-js-on-vercel"><strong>View repository →</strong></a> (private)</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🧮 React Native Scientific Calculator</h3>
-      <p>A mobile scientific calculator with a Node.js API for calculation history.</p>
-      <p>React Native · JavaScript · Node.js</p>
+      <p>A cross-platform scientific calculator with a custom math parser and a cloud API for saving calculation sheets.</p>
+      <p>React Native · JavaScript · Math.js · Node API</p>
+      <p><a href="https://lami-chemeda-github-io-75n7.vercel.app/#portfolio"><strong>View portfolio case study ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔐 ASP.NET Authentication Portal</h3>
-      <p>An authentication project built with ASP.NET Core and SQL Server.</p>
-      <p>ASP.NET Core · C# · SQL Server</p>
+      <p>An ASP.NET Core authentication portal using ASP.NET Identity, password hashing, anti-forgery tokens, and multi-factor authentication triggers.</p>
+      <p>ASP.NET Core · C# · SQL Server · Entity Framework</p>
+      <p><a href="https://lami-chemeda-github-io-75n7.vercel.app/#portfolio"><strong>View portfolio case study ↗</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>👥 Java Employee System</h3>
-      <p>A Java application for employee information management.</p>
-      <p>Java · JDBC · MySQL</p>
+      <p>An employee information system built with advanced Java, using MVC and JDBC with MySQL.</p>
+      <p>Java · JDBC · MySQL · MVC</p>
+      <p><a href="https://github.com/Lami-Chemeda/employee-information-system"><strong>View repository →</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Responsive Web Calculator</h3>
-      <p>A browser-based calculator built with HTML, CSS, and JavaScript.</p>
+      <p>A responsive, dependency-free browser calculator with CSS Grid styling and keyboard input support.</p>
       <p>HTML · CSS · JavaScript</p>
+      <p><a href="https://lami-chemeda-github-io-75n7.vercel.app/#portfolio"><strong>View portfolio case study ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🗳️ Ethiopian Government Online Voting System — Admin Dashboard</h3>
+      <p>An election administration dashboard for voter registry management, regional voting analytics, audit logs, and PDF reports.</p>
+      <p>ASP.NET Core · ADO.NET · Chart.js · SQL Server</p>
+      <p><a href="https://ethiopian-government-online-voting.onrender.com/"><strong>Live demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Lami-Chemeda/Ethiopian-government-online-voting-system"><strong>View repository →</strong></a></p>
     </td>
   </tr>
 </table>
+
+<p align="center"><a href="https://lami-chemeda-github-io-75n7.vercel.app/#portfolio"><strong>Explore all project case studies on my portfolio ↗</strong></a></p>
 
 <p align="center">
   <a href="https://github.com/Lami-Chemeda?tab=repositories"><img src="https://img.shields.io/badge/Browse%20All%20Repositories-00d4ff?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="Browse all repositories on GitHub"/></a>
