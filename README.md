@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a2744,100:0d2137&amp;height=220&amp;section=header&amp;text=Lami%20Chemeda%20Kitila&amp;fontSize=48&amp;fontColor=00d4ff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Full-Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20ERP%20Developer&amp;descAlignY=60&amp;descColor=ffffff" width="100%" alt="Lami Chemeda Kitila — Full-Stack Developer, Backend Engineer and ERP Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a2744,100:0d2137&amp;height=220&amp;section=header&amp;text=Lami%20Chemeda%20Kitila&amp;fontSize=48&amp;fontColor=00d4ff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Full-Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20ERP%20Developer&amp;descAlignY=60&amp;descColor=ffffff" width="100%" alt="Lami Chemeda Kitila — Full-Stack Developer,  AI and Backend Engineer and ERP Developer" />
 
   <h3>Building thoughtful applications, from the database to the user interface.</h3>
 
