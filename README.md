@@ -191,7 +191,7 @@ I'm **Lami Chemeda Kitila**, a Software Developer and AI Engineer at OTech. I wo
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="./profile/contributions-e9c8a4b87c12.svg" alt="GitHub contributions, daily contribution graph, and streaks for the last year" width="100%" />
+  <img src="./profile/contributions-87a05776e8ac.svg" alt="GitHub contributions, daily contribution graph, and streaks for the last year" width="100%" />
   <br/>
   <a href="https://github.com/Lami-Chemeda?tab=overview">View my contribution graph on GitHub</a>
 </div>
